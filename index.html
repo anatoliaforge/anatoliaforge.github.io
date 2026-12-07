@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anatolia Forge – Mobile Games</title>
+  <meta name="description" content="Anatolia Forge is an independent mobile game studio. Our first game: Cube Master, a 3D color cube puzzle." />
+  <link rel="icon" href="cube-master/icon.png" />
+  <style>
+    :root { --bg: #0b1020; --card: #141b36; --text: #e8ecff; --muted: #a9b3d9; --accent: #ffb020; --line: #26305a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--text);
+      background: radial-gradient(1200px 600px at 50% -10%, #2a3570 0%, var(--bg) 60%) fixed, var(--bg); min-height: 100vh; }
+    main { max-width: 900px; margin: 0 auto; padding: 56px 20px 64px; }
+    .brand { text-align: center; }
+    .mark { width: 76px; height: 76px; margin: 0 auto 14px; border-radius: 20px; display: grid; place-items: center;
+      background: linear-gradient(145deg, #ff8a1f, #c2410c); box-shadow: 0 12px 40px rgba(255, 138, 31, .35); }
+    .mark svg { width: 44px; height: 44px; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); letter-spacing: .06em; }
+    .tag { color: var(--muted); margin: 6px 0 0; font-size: 1.05rem; }
+    h2 { margin: 48px 0 16px; font-size: 1.2rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    .game { display: flex; gap: 20px; align-items: center; background: var(--card); border: 1px solid var(--line);
+      border-radius: 22px; padding: 20px; }
+    .game img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+    .game h3 { margin: 0 0 4px; font-size: 1.35rem; }
+    .game p { margin: 0 0 10px; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .links a { color: var(--text); text-decoration: none; font-size: .9rem; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); }
+    .links a:hover { border-color: var(--accent); }
+    .soon { opacity: .55; pointer-events: none; }
+    .contact { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 18px 20px; color: var(--muted); }
+    .contact strong { color: var(--text); }
+    footer { margin-top: 48px; text-align: center; color: var(--muted); font-size: .88rem; }
+    @media (max-width: 520px) { .game { flex-direction: column; text-align: center; } .links { justify-content: center; } }
+  </style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <div class="mark" aria-hidden="true">
+      <!-- anvil + spark mark -->
+      <svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M8 18h26c0 5-4 8-9 8h-2v5h7v5H14v-5h7v-5h-4c-5 0-9-3-9-8z" fill="rgba(255,255,255,.15)"/>
+        <path d="M36 10l2 4M41 13l-4 2M38 6v3" />
+      </svg>
+    </div>
+    <h1>ANATOLIA FORGE</h1>
+    <p class="tag">An independent mobile game studio. Small, colorful games crafted with care.</p>
+  </div>
+
+  <h2>Our games</h2>
+  <article class="game">
+    <img src="cube-master/icon.png" alt="Cube Master icon" />
+    <div>
+      <h3>Cube Master</h3>
+      <p>Twist the cube, match the colors, earn coins and unlock wild new cubes. A relaxing 3D color puzzle with levels, a free mode (2×2, 3×3, 4×4) and daily challenges.</p>
+      <div class="links">
+        <a class="soon" href="#">Google Play – coming soon</a>
+        <a href="cube-master/privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </article>
+
+  <h2>Contact</h2>
+  <div class="contact">Questions, feedback or support: <a href="mailto:pyschosman36@gmail.com">pyschosman36@gmail.com</a></div>
+
+  <footer>© 2026 Anatolia Forge</footer>
+</main>
+</body>
+</html>
